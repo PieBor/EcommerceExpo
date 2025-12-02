@@ -1,0 +1,13 @@
+npm init
+
+//backend
+
+npm install express dotenv
+
+//admin
+npm create vite@latest . 
+
+
+
+//mobile
+npx create-expo-app@latest .
